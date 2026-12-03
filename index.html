@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 18th Birthday Dana 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #ffe5ef, #ffc5da, #fff0f5);
+    color: #a83d69;
+    overflow-x: hidden;
+}
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    color: #ff79a9;
+    opacity: .55;
+    animation: floatUp linear infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-115vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.screen {
+    display: none;
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    animation: appear 1s ease;
+}
+
+.screen.active {
+    display: block;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.small-text {
+    font-size: 15px;
+    letter-spacing: 3px;
+    color: #b64b77;
+    font-weight: 800;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(55px, 12vw, 85px);
+    color: #e34e89;
+    margin: 15px 0;
+    font-weight: normal;
+}
+
+.subtitle {
+    font-size: 17px;
+    color: #a94d70;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.big-heart {
+    font-size: 75px;
+    display: inline-block;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+.btn {
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #ff78a8, #e94f88);
+    color: white;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 8px 25px #e94f8840;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px #e94f8860;
+}
+
+.envelope {
+    font-size: 100px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+.letter {
+    background: rgba(255,255,255,.88);
+    padding: 35px 30px;
+    border-radius: 25px;
+    box-shadow: 0 12px 40px #c34c7920;
+    border: 1px solid white;
+    text-align: left;
+    line-height: 2;
+    font-size: 15px;
+    color: #92506b;
+}
+
+.letter h2 {
+    font-family: 'Great Vibes', cursive;
+    text-align: center;
+    color: #e34e89;
+    font-size: 43px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.letter p {
+    margin-bottom: 15px;
+}
+
+.signature {
+    text-align: center;
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    color: #e34e89;
+    margin-top: 20px;
+}
+
+.cake {
+    font-size: 100px;
+    margin: 20px 0;
+    animation: bounce 2s infinite;
+}
+
+.footer {
+    margin-top: 25px;
+    color: #c36a8c;
+    font-size: 13px;
+}
+
+@media(max-width: 480px) {
+    .letter {
+        padding: 25px 20px;
+        font-size: 14px;
+    }
+
+    .letter h2 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="hearts"></div>
+
+<main class="container">
+
+    <!-- WELCOME SCREEN -->
+    <section class="screen active" id="welcome">
+        <div class="small-text">A LITTLE SURPRISE FOR SOMEONE SPECIAL</div>
+
+        <div class="big-heart">💗</div>
+
+        <h1>Happy Birthday<br>Dana!</h1>
+
+        <p class="subtitle">
+            Someone special is turning 18 today... 🌷<br>
+            And I made something just for you.
+        </p>
+
+        <button class="btn" onclick="showScreen('surprise')">
+            Open Your Surprise 💌
+        </button>
+
+        <div class="footer">Made with a little extra love ♡</div>
+    </section>
+
+
+    <!-- SURPRISE SCREEN -->
+    <section class="screen" id="surprise">
+
+        <div class="small-text">JUST FOR YOU, DANA</div>
+
+        <div class="envelope">💌</div>
+
+        <h1>A Little Letter</h1>
+
+        <p class="subtitle">
+            I have a few things I wanted to tell you...
+            <br>Take a moment and open this ♡
+        </p>
+
+        <button class="btn" onclick="showScreen('letter')">
+            Read Your Letter 💗
+        </button>
+
+    </section>
+
+
+    <!-- LETTER SCREEN -->
+    <section class="screen" id="letter">
+
+        <div class="letter">
+
+            <h2>Happy 18th Birthday, Dana! 💗</h2>
+
+            <p>
+                First of all, I hope your 18th birthday is as
+                beautiful and special as you are.
+            </p>
+
+            <p>
+                I just wanted to say that I'm genuinely glad
+                I met you. Even though we haven't known each
+                other for that long, you've already become
+                someone I'm really happy to have in my life.
+            </p>
+
+            <p>
+                I hope this new chapter brings you endless
+                happiness, beautiful memories, big smiles,
+                and everything your heart wishes for.
+            </p>
+
+            <p>
+                And honestly, I hope we get to share a lot
+                of good days, laughs, little moments, and
+                beautiful memories together.
+                Who knows what the future has waiting for us?
+                But I'm definitely looking forward to finding out.
+            </p>
+
+            <p>
+                Enjoy your day, birthday girl.
+                You deserve all the happiness in the world. 🥹
+            </p>
+
+            <div class="signature">
+                Happy 18th, Dana! 🌷
+            </div>
+
+        </div>
+
+        <br>
+
+        <button class="btn" onclick="showScreen('ending')">
+            One Last Surprise 🎂
+        </button>
+
+    </section>
+
+
+    <!-- FINAL SCREEN -->
+    <section class="screen" id="ending">
+
+        <div class="small-text">YOUR SPECIAL DAY</div>
+
+        <div class="cake">🎂</div>
+
+        <h1>18 Looks Beautiful on You!</h1>
+
+        <p class="subtitle">
+            Here's to new beginnings,<br>
+            endless smiles, and more beautiful days together.
+            <br><br>
+            May all your wishes come true, Dana. 💗
+        </p>
+
+        <div style="font-size:35px; margin:20px">
+            🌷 💕 🦋 💗 🌷
+        </div>
+
+        <p class="signature">With a smile, just for you ♡</p>
+
+        <button class="btn" onclick="showScreen('welcome')">
+            Read Again 💌
+        </button>
+
+    </section>
+
+</main>
+
+<script>
+
+// Floating hearts
+const heartContainer = document.getElementById('hearts');
+
+const symbols = ['♡', '♥', '💕', '💗', '🌸'];
+
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.innerHTML = symbols[
+        Math.floor(Math.random() * symbols.length)
+    ];
+
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.fontSize = (15 + Math.random() * 25) + 'px';
+    heart.style.animationDuration = (6 + Math.random() * 8) + 's';
+
+    heartContainer.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 14000);
+}
+
+setInterval(createHeart, 450);
+
+// Screen navigation
+function showScreen(id) {
+    document.querySelectorAll('.screen').forEach(screen => {
+        screen.classList.remove('active');
+    });
+
+    document.getElementById(id).classList.add('active');
+
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}
+
+</script>
+
+</body>
+</html>
