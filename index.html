@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Dana | A Special 18th Birthday</title>
+<title>For Dana | Happy 18th Birthday 💗</title>
 
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
 
@@ -44,8 +44,6 @@ body::before {
         linear-gradient(135deg, #fff8fa, #ffeaf1);
 }
 
-/* Floating decorations */
-
 #decorations {
     position: fixed;
     inset: 0;
@@ -82,8 +80,6 @@ body::before {
     to { opacity: .9; transform: scale(1.2); }
 }
 
-/* Main layout */
-
 .container {
     min-height: 100vh;
     width: 100%;
@@ -109,8 +105,6 @@ body::before {
     from { opacity: 0; transform: translateY(22px); }
     to { opacity: 1; transform: translateY(0); }
 }
-
-/* Typography */
 
 .eyebrow {
     font-size: 10px;
@@ -144,8 +138,6 @@ h1 {
     line-height: 2;
 }
 
-/* Decorative heart */
-
 .main-heart {
     font-size: 62px;
     display: inline-block;
@@ -158,8 +150,6 @@ h1 {
     0%,100% { transform: scale(1); }
     50% { transform: scale(1.14); }
 }
-
-/* Buttons */
 
 .btn {
     display: inline-block;
@@ -190,8 +180,6 @@ h1 {
     margin-top: 12px;
 }
 
-/* Opening screen */
-
 .top-decoration {
     font-size: 23px;
     letter-spacing: 10px;
@@ -215,7 +203,7 @@ h1 {
     background: #edc4d4;
 }
 
-/* Envelope screen */
+/* Envelope */
 
 .envelope-wrapper {
     margin: 35px auto;
@@ -335,7 +323,7 @@ h1 {
     margin-top: 22px;
 }
 
-/* Final screen */
+/* Final page */
 
 .cake {
     font-size: 105px;
@@ -363,6 +351,76 @@ h1 {
     color: #a9798c;
 }
 
+/* Music and QR */
+
+.music-card {
+    margin: 30px auto 20px;
+    max-width: 390px;
+    padding: 30px 20px;
+    background: rgba(255,255,255,.88);
+    border: 1px solid #f4c6d7;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px #d9689420;
+}
+
+.music-card h2 {
+    font-family: 'Playfair Display', serif;
+    color: #b65e80;
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.music-card p {
+    color: #ad8092;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.music-note {
+    font-size: 30px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.qr-frame {
+    display: inline-block;
+    background: white;
+    padding: 12px;
+    border: 3px solid #f4c6d7;
+    border-radius: 18px;
+    margin: 20px 0;
+    box-shadow: 0 8px 25px #d9689420;
+}
+
+.qr-frame img {
+    display: block;
+    width: 190px;
+    height: 190px;
+}
+
+.scan-text {
+    font-weight: 700;
+    color: #d16f94 !important;
+    letter-spacing: 3px;
+}
+
+.spotify-link {
+    display: inline-block;
+    text-decoration: none;
+    margin-top: 17px;
+    padding: 12px 22px;
+    border-radius: 30px;
+    background: #e9a4bd;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.spotify-link:hover {
+    background: #d77d9f;
+    transform: translateY(-2px);
+}
+
 .footer {
     font-size: 11px;
     color: #c18ca1;
@@ -375,6 +433,10 @@ h1 {
     .letter-card { padding: 26px 20px; }
     .letter-body { font-size: 13px; }
     .envelope-wrapper { transform: scale(.9); }
+    .qr-frame img {
+        width: 180px;
+        height: 180px;
+    }
 }
 </style>
 </head>
@@ -559,7 +621,7 @@ h1 {
 </section>
 
 
-<!-- SCREEN 4: THE END -->
+<!-- SCREEN 4: FINAL PAGE + SPOTIFY QR -->
 
 <section class="screen" id="ending">
 
@@ -594,6 +656,47 @@ h1 {
 
     </div>
 
+    <!-- SONG QR CODE -->
+
+    <div class="music-card">
+
+        <div class="music-note">🎧 💗 🎶</div>
+
+        <h2>A Little Song For You</h2>
+
+        <p>
+            Every special day deserves a special song.
+            Here's one I wanted to share with you.
+        </p>
+
+        <div class="qr-frame">
+
+            <img
+                src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1W19bowAmX4WJusclbWIbM%3Fsi%3D1b85126cf939418f"
+                alt="Scan to listen to your birthday song"
+            >
+
+        </div>
+
+        <p class="scan-text">
+            SCAN ME ♡
+        </p>
+
+        <p>
+            A little melody, just for you, Dana. 🌷
+        </p>
+
+        <a
+            class="spotify-link"
+            href="https://open.spotify.com/track/1W19bowAmX4WJusclbWIbM?si=1b85126cf939418f"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            LISTEN ON SPOTIFY ♫
+        </a>
+
+    </div>
+
     <div class="script" style="font-size:50px">
         Happy Birthday!
     </div>
@@ -606,7 +709,9 @@ h1 {
         READ AGAIN 💌
     </button>
 
-    <div class="footer">A LITTLE MEMORY FOR YOUR 18TH</div>
+    <div class="footer">
+        A LITTLE MEMORY FOR YOUR 18TH
+    </div>
 
 </section>
 
@@ -625,12 +730,17 @@ function createDecoration() {
     const item = document.createElement('div');
 
     item.className = 'float';
+
     item.textContent =
         symbols[Math.floor(Math.random()*symbols.length)];
 
     item.style.left = Math.random()*100 + 'vw';
-    item.style.fontSize = (13+Math.random()*23)+'px';
-    item.style.animationDuration = (8+Math.random()*9)+'s';
+
+    item.style.fontSize =
+        (13+Math.random()*23)+'px';
+
+    item.style.animationDuration =
+        (8+Math.random()*9)+'s';
 
     decorationBox.appendChild(item);
 
@@ -639,7 +749,8 @@ function createDecoration() {
 
 setInterval(createDecoration, 650);
 
-// Navigation
+
+// Page navigation
 
 function goTo(id) {
 
@@ -656,6 +767,7 @@ function goTo(id) {
 
 }
 
+
 // Background sparkles
 
 for(let i=0;i<14;i++){
@@ -663,9 +775,13 @@ for(let i=0;i<14;i++){
     const sparkle = document.createElement('div');
 
     sparkle.className = 'sparkle';
+
     sparkle.textContent = '✧';
+
     sparkle.style.left = Math.random()*100+'vw';
+
     sparkle.style.top = Math.random()*100+'vh';
+
     sparkle.style.animationDelay = Math.random()*3+'s';
 
     document.body.appendChild(sparkle);
