@@ -14,7 +14,6 @@
     --dark: #8e4966;
     --light: #fff5f8;
     --rose: #f5c4d5;
-    --white: #fffdfd;
 }
 
 * {
@@ -203,6 +202,285 @@ h1 {
     background: #edc4d4;
 }
 
+/* FIRST PAGE - BIRTHDAY CAKE */
+
+.birthday-screen {
+    max-width: 650px;
+}
+
+.birthday-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(37px, 8vw, 64px);
+    color: #a95275;
+    margin: 15px 0;
+    line-height: 1.3;
+}
+
+.birthday-title span {
+    color: #e37da3;
+    font-style: italic;
+}
+
+.birthday-intro {
+    font-size: 14px;
+    color: #ad8194;
+    line-height: 1.9;
+    max-width: 400px;
+    margin: 0 auto 15px;
+}
+
+/* Cake illustration */
+
+.cake-area {
+    position: relative;
+    width: 100%;
+    max-width: 390px;
+    height: 285px;
+    margin: 15px auto 5px;
+}
+
+.cake-plate {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 95%;
+    height: 20px;
+    background: linear-gradient(#fff, #f1c8d8);
+    border-radius: 50%;
+    box-shadow: 0 10px 20px #c77c9b25;
+}
+
+.cake-bottom {
+    position: absolute;
+    bottom: 27px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 85%;
+    height: 105px;
+    border-radius: 18px 18px 24px 24px;
+    background: linear-gradient(135deg, #f7c6d8, #ed9dbb);
+    box-shadow: inset 0 -10px 0 #e78eae;
+}
+
+.cake-bottom::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 18px;
+    background: #fff1f5;
+    border-radius: 50%;
+}
+
+.cake-bottom::after {
+    content: "♡  ♡  ♡  ♡  ♡";
+    position: absolute;
+    top: 43px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 22px;
+    letter-spacing: 8px;
+}
+
+.cake-top {
+    position: absolute;
+    bottom: 120px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 87%;
+    height: 45px;
+    border-radius: 50%;
+    background: linear-gradient(#fff6f8, #f9d4e0);
+    z-index: 2;
+}
+
+/* 18 candles */
+
+.candles {
+    position: absolute;
+    z-index: 4;
+    bottom: 150px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 88%;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    justify-items: center;
+    row-gap: 2px;
+}
+
+.candle {
+    position: relative;
+    border: none;
+    background: linear-gradient(
+        90deg,
+        #f5a6c2,
+        #fff4f7,
+        #e98eae
+    );
+    width: 11px;
+    height: 49px;
+    border-radius: 3px;
+    cursor: pointer;
+    padding: 0;
+    margin-top: 0;
+    transition: .25s;
+}
+
+.candle:nth-child(3n+2) {
+    background: linear-gradient(
+        90deg,
+        #e9b4d0,
+        #fff4f8,
+        #d98caf
+    );
+}
+
+.candle:nth-child(3n) {
+    background: linear-gradient(
+        90deg,
+        #f4c4a5,
+        #fff5ed,
+        #e5a37f
+    );
+}
+
+.candle:focus-visible {
+    outline: 3px solid #d96894;
+    outline-offset: 5px;
+}
+
+.flame {
+    position: absolute;
+    width: 12px;
+    height: 19px;
+    top: -22px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: radial-gradient(
+        ellipse at 50% 65%,
+        #fff5a6 0%,
+        #ffc45a 45%,
+        #ff8a61 75%,
+        transparent 78%
+    );
+    border-radius: 50% 50% 45% 45%;
+    animation: flicker .65s infinite alternate;
+    filter: drop-shadow(0 0 7px #ffbb6a);
+    transform-origin: bottom center;
+}
+
+@keyframes flicker {
+    0% {
+        transform: translateX(-50%) rotate(-5deg) scale(1);
+    }
+    100% {
+        transform: translateX(-50%) rotate(5deg) scale(1.12,.92);
+    }
+}
+
+.candle.blown {
+    cursor: default;
+}
+
+.candle.blown .flame {
+    display: none;
+}
+
+.candle.blown::after {
+    content: "";
+    position: absolute;
+    width: 13px;
+    height: 20px;
+    left: 50%;
+    top: -25px;
+    border-radius: 50%;
+    border-left: 2px solid #c8aab5;
+    opacity: 0;
+    transform: translateX(-50%);
+    animation: smoke .9s ease-out forwards;
+}
+
+@keyframes smoke {
+    0% {
+        opacity: .7;
+        transform: translate(-50%, 5px) scale(.5);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-20%, -28px) scale(1.7);
+    }
+}
+
+.cake-sprinkles {
+    position: absolute;
+    bottom: 45px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+    color: #fff9fa;
+    font-size: 18px;
+    letter-spacing: 15px;
+    white-space: nowrap;
+}
+
+.cake-instruction {
+    color: #bd7995;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 4px;
+}
+
+.counter {
+    font-size: 12px;
+    font-weight: 700;
+    color: #d16f94;
+    margin-top: 15px;
+}
+
+.wish-message {
+    display: none;
+    max-width: 430px;
+    margin: 22px auto 0;
+    padding: 23px;
+    background: rgba(255,255,255,.8);
+    border: 1px solid #f4c6d7;
+    border-radius: 22px;
+    box-shadow: 0 10px 35px #d9689420;
+    animation: fadeIn 1s ease;
+}
+
+.wish-message.show {
+    display: block;
+}
+
+.wish-message h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 40px;
+    color: #d96894;
+    margin-bottom: 10px;
+}
+
+.wish-message p {
+    color: #a9798c;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.birthday-next {
+    display: none;
+}
+
+.birthday-next.show {
+    display: inline-block;
+    animation: fadeIn 1s ease;
+}
+
 /* Envelope */
 
 .envelope-wrapper {
@@ -325,7 +603,7 @@ h1 {
 
 /* Final page */
 
-.cake {
+.cake-final {
     font-size: 105px;
     margin: 25px 0;
     animation: cakeBounce 2s infinite;
@@ -437,6 +715,11 @@ h1 {
         width: 180px;
         height: 180px;
     }
+    .cake-area {
+        transform: scale(.92);
+        transform-origin: center top;
+        margin-bottom: -15px;
+    }
 }
 </style>
 </head>
@@ -447,9 +730,98 @@ h1 {
 
 <main class="container">
 
+<!-- SCREEN 0: BLOW THE CANDLES -->
+
+<section class="screen birthday-screen active" id="birthday">
+
+    <div class="top-decoration">🌷 ♡ ✨ ♡ 🌷</div>
+
+    <div class="eyebrow">Today is a very special day</div>
+
+    <h1 class="birthday-title">
+        It's Your Birthday,<br>
+        <span>Dana!</span>
+    </h1>
+
+    <p class="birthday-intro">
+        You're turning 18! Before we get to your surprise,
+        there's something you need to do...
+        Make a wish and blow out your candles! 💗
+    </p>
+
+    <div class="cake-area">
+
+        <div class="cake-plate"></div>
+
+        <div class="cake-bottom"></div>
+
+        <div class="cake-top"></div>
+
+        <div class="candles" id="candles">
+
+            <!-- 18 interactive candles -->
+
+            <button class="candle" aria-label="Blow out candle 1" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 2" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 3" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 4" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 5" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 6" onclick="blowCandle(this)"><span class="flame"></span></button>
+
+            <button class="candle" aria-label="Blow out candle 7" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 8" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 9" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 10" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 11" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 12" onclick="blowCandle(this)"><span class="flame"></span></button>
+
+            <button class="candle" aria-label="Blow out candle 13" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 14" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 15" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 16" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 17" onclick="blowCandle(this)"><span class="flame"></span></button>
+            <button class="candle" aria-label="Blow out candle 18" onclick="blowCandle(this)"><span class="flame"></span></button>
+
+        </div>
+
+        <div class="cake-sprinkles">✧ ♡ ✧ ♡ ✧</div>
+
+    </div>
+
+    <p class="cake-instruction" id="cakeInstruction">
+        TAP EACH CANDLE TO BLOW IT OUT 🕯️
+    </p>
+
+    <p class="counter" id="counter">
+        18 candles still glowing 💗
+    </p>
+
+    <!-- Appears when every candle is blown out -->
+
+    <div class="wish-message" id="wishMessage">
+
+        <h2>Make a Wish, Dana! ✨</h2>
+
+        <p>
+            Close your eyes, think of something your heart
+            truly wishes for, and let the universe hear it.
+            You deserve all the beautiful things coming your way. 💗
+        </p>
+
+        <button class="btn birthday-next" id="wishButton" onclick="goTo('welcome')">
+            I'VE MADE MY WISH 💗
+        </button>
+
+    </div>
+
+    <div class="footer">A LITTLE BIRTHDAY MAGIC JUST FOR YOU</div>
+
+</section>
+
+
 <!-- SCREEN 1: WELCOME -->
 
-<section class="screen active" id="welcome">
+<section class="screen" id="welcome">
 
     <div class="top-decoration">🌷 ♡ ✨ ♡ 🌷</div>
 
@@ -627,7 +999,7 @@ h1 {
 
     <div class="eyebrow">A new chapter begins</div>
 
-    <div class="cake">🎂</div>
+    <div class="cake-final">🎂</div>
 
     <div class="script">Chapter 18</div>
 
@@ -705,8 +1077,8 @@ h1 {
         Never stop being you, Dana. ♡
     </p>
 
-    <button class="btn btn-outline" onclick="goTo('welcome')">
-        READ AGAIN 💌
+    <button class="btn btn-outline" onclick="goTo('birthday')">
+        START AGAIN 🎂
     </button>
 
     <div class="footer">
@@ -716,6 +1088,7 @@ h1 {
 </section>
 
 </main>
+
 
 <script>
 
@@ -750,6 +1123,54 @@ function createDecoration() {
 setInterval(createDecoration, 650);
 
 
+// Birthday candles
+
+let blownCount = 0;
+
+const totalCandles = 18;
+
+function blowCandle(candle) {
+
+    if (candle.classList.contains('blown')) {
+        return;
+    }
+
+    candle.classList.add('blown');
+
+    blownCount++;
+
+    const remaining = totalCandles - blownCount;
+
+    const counter = document.getElementById('counter');
+
+    if (remaining > 0) {
+
+        counter.textContent =
+            remaining + ' candles still glowing 💗';
+
+    } else {
+
+        counter.textContent =
+            'All 18 candles are out! ✨';
+
+        document.getElementById('cakeInstruction').textContent =
+            'YOU DID IT, BIRTHDAY GIRL! 💗';
+
+        document.getElementById('wishMessage')
+            .classList.add('show');
+
+        document.getElementById('wishButton')
+            .classList.add('show');
+
+        // Little celebration
+
+        for (let i = 0; i < 20; i++) {
+            setTimeout(createDecoration, i * 100);
+        }
+    }
+}
+
+
 // Page navigation
 
 function goTo(id) {
@@ -758,7 +1179,9 @@ function goTo(id) {
         screen.classList.remove('active');
     });
 
-    document.getElementById(id).classList.add('active');
+    const nextScreen = document.getElementById(id);
+
+    nextScreen.classList.add('active');
 
     window.scrollTo({
         top: 0,
