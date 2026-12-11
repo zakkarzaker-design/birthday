@@ -97,23 +97,6 @@ h1{font-family:'Playfair Display',serif;font-size:clamp(42px,9vw,76px);line-heig
 .footer{font-size:10px;color:#bd8ca2;letter-spacing:2px;margin-top:38px}
 @media(max-width:600px){body::after{inset:7px;border-radius:20px}.container{padding:34px 16px}.letter-card{padding:27px 21px}.letter-body{font-size:13px;line-height:2}.envelope-wrapper{transform:scale(.92)}.qr-frame img{width:180px;height:180px}.cake-area{transform:scale(.94);transform-origin:center top;margin-bottom:-13px}.birthday-intro{font-size:13px}.eyebrow{letter-spacing:2.8px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
-
-/* CODE-DRAWN ROMANTIC BOUQUET PAGE */
-.flower-screen{max-width:900px!important;padding:4px 0 20px}
-.flower-heading{font-family:'Great Vibes',cursive;font-size:clamp(48px,9vw,76px);font-weight:400;color:#ce7196;text-shadow:0 5px 22px rgba(217,120,158,.18);margin:0 0 2px}
-.flower-subheading{font-family:'Playfair Display',serif;color:#a66b84;font-size:clamp(13px,2.8vw,17px);letter-spacing:.4px;margin:0 auto 16px}
-.bouquet-frame{position:relative;width:min(100%,760px);margin:0 auto;overflow:hidden;border:1px solid rgba(255,255,255,.95);border-radius:34px;background:radial-gradient(ellipse at 50% 38%,#fff9fc 0%,#fce5ee 55%,#f6d5e3 100%);box-shadow:0 28px 85px rgba(180,91,132,.2),0 5px 22px rgba(180,91,132,.1);isolation:isolate}
-.bouquet-art{display:block;width:100%;height:auto}
-.bouquet-note-hit{position:absolute;z-index:3;left:42%;top:35%;width:17%;height:17%;border:0;border-radius:50%;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent;display:grid;place-items:center;color:#fff;text-shadow:0 0 8px #fff,0 0 20px #ed6b9e,0 0 38px #e85c96;font-size:clamp(58px,10vw,94px);line-height:1;filter:drop-shadow(0 5px 14px rgba(210,79,137,.48));transition:transform .25s,filter .25s}
-.bouquet-note-hit:hover,.bouquet-note-hit:focus-visible{transform:scale(1.13);filter:drop-shadow(0 0 22px #fff) drop-shadow(0 5px 18px #dc6b9d)}
-.bouquet-note-hit:focus-visible{outline:2px solid #fff;outline-offset:5px}
-.bouquet-note-hit::after{content:"";position:absolute;inset:7%;border:2px solid rgba(255,255,255,.5);border-radius:50%;animation:notePulse 2s ease-out infinite;pointer-events:none}
-@keyframes notePulse{0%{transform:scale(.72);opacity:.9}100%{transform:scale(1.65);opacity:0}}
-.flower-hint{margin:16px auto 0;color:#b87593;font-size:11px;letter-spacing:1.8px;font-weight:700}
-.flower-dedication{max-width:560px;margin:13px auto 0;color:#a9788d;font-family:'Playfair Display',serif;font-style:italic;font-size:14px;line-height:1.8}
-@media(max-width:600px){.flower-screen{padding:0}.bouquet-frame{border-radius:22px;width:100%}.flower-note-hit{font-size:58px}.flower-hint{font-size:9px;letter-spacing:1px;margin-top:11px}.flower-dedication{font-size:12px;padding:0 12px}}
-
-
 </style>
 </head>
 
@@ -280,81 +263,14 @@ h1{font-family:'Playfair Display',serif;font-size:clamp(42px,9vw,76px);line-heig
         </p>
         <div style="font-size:35px;margin-top:20px">🌷 🦋 💕 ✨</div>
     </div>
-    <button class="btn" onclick="goTo('flowers')">I HAVE ONE MORE THING FOR YOU 🌷</button>
-</section>
 
-<section class="screen flower-screen" id="flowers">
-    <div class="eyebrow">A little something for you</div>
-    <h1 class="flower-heading">A Bouquet for Dana</h1>
-    <p class="flower-subheading">A garden of flowers, chosen just for you ♡</p>
-    <figure class="bouquet-frame" aria-label="An illustrated bouquet of pink flowers drawn entirely with SVG code">
-      <svg class="bouquet-art" viewBox="0 0 760 820" role="img" aria-labelledby="bouquetTitle bouquetDesc" xmlns="http://www.w3.org/2000/svg">
-        <title id="bouquetTitle">A pink bouquet for Dana</title><desc id="bouquetDesc">A lush arrangement of roses, peonies, tulips, daisies and tiny blossoms, wrapped in pink paper and tied with a satin bow.</desc>
-        <defs>
-          <radialGradient id="bgGlow"><stop stop-color="#fffdfd"/><stop offset=".72" stop-color="#fbe6ef"/><stop offset="1" stop-color="#f4d2e0"/></radialGradient>
-          <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1f6"/><stop offset=".48" stop-color="#f4bfd2"/><stop offset="1" stop-color="#df91b1"/></linearGradient>
-          <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe2ed"/><stop offset=".45" stop-color="#e989ae"/><stop offset="1" stop-color="#c95e8b"/></linearGradient>
-          <radialGradient id="rose"><stop stop-color="#ffb5ce"/><stop offset=".58" stop-color="#ee83a9"/><stop offset="1" stop-color="#c94f82"/></radialGradient>
-          <radialGradient id="lightRose"><stop stop-color="#fff4f7"/><stop offset=".65" stop-color="#f6b6cc"/><stop offset="1" stop-color="#df7fa4"/></radialGradient>
-          <radialGradient id="lilac"><stop stop-color="#fff1fa"/><stop offset=".65" stop-color="#d9a6d1"/><stop offset="1" stop-color="#a96ca9"/></radialGradient>
-          <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9fc59a"/><stop offset="1" stop-color="#477d68"/></linearGradient>
-          <filter id="softShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="9"/></filter>
-          <g id="leafPair"><path d="M0 0 C-38 -44 -76 -40 -82 -9 C-48 17 -20 18 0 0Z" fill="url(#leaf)"/><path d="M0 0 C30 -47 67 -51 80 -25 C60 11 28 19 0 0Z" fill="url(#leaf)"/><path d="M-70 -13L-5 -1L65 -29" fill="none" stroke="#d8e8cb" stroke-width="2" opacity=".55"/></g>
-          <g id="roseFlower">
-            <g fill="url(#rose)" stroke="#d76591" stroke-width="1.3">
-              <ellipse cy="-25" rx="18" ry="31"/><ellipse transform="rotate(45)" cy="-25" rx="18" ry="31"/><ellipse transform="rotate(90)" cy="-25" rx="18" ry="31"/><ellipse transform="rotate(135)" cy="-25" rx="18" ry="31"/>
-              <ellipse transform="rotate(22)" cy="-17" rx="14" ry="23" fill="#f7a0bc"/><ellipse transform="rotate(82)" cy="-17" rx="14" ry="23" fill="#f7a0bc"/><ellipse transform="rotate(142)" cy="-17" rx="14" ry="23" fill="#f7a0bc"/>
-            </g><path d="M-12 1C-19 -17 1 -30 13 -18C27 -4 7 13 -5 7C-17 1 -5 -13 4 -9" fill="none" stroke="#b94175" stroke-width="4" stroke-linecap="round"/><circle r="4" fill="#ffe4ed"/>
-          </g>
-          <g id="peonyFlower">
-            <g fill="url(#lightRose)" stroke="#e68cac" stroke-width="1.2"><ellipse cy="-27" rx="18" ry="32"/><ellipse transform="rotate(45)" cy="-27" rx="18" ry="32"/><ellipse transform="rotate(90)" cy="-27" rx="18" ry="32"/><ellipse transform="rotate(135)" cy="-27" rx="18" ry="32"/><ellipse transform="rotate(22)" cy="-19" rx="15" ry="25" fill="#ffe2eb"/><ellipse transform="rotate(82)" cy="-19" rx="15" ry="25" fill="#f8c2d4"/><ellipse transform="rotate(142)" cy="-19" rx="15" ry="25" fill="#ffe8ef"/></g><circle r="11" fill="#e98eae"/><path d="M-8 0Q0 -13 8 0Q0 12 -8 0" fill="#ffe9a9"/>
-          </g>
-          <g id="daisy"><g fill="#fff9fb" stroke="#e9b4c8" stroke-width="1"><ellipse cy="-15" rx="6" ry="14"/><ellipse transform="rotate(45)" cy="-15" rx="6" ry="14"/><ellipse transform="rotate(90)" cy="-15" rx="6" ry="14"/><ellipse transform="rotate(135)" cy="-15" rx="6" ry="14"/></g><circle r="7" fill="#f5c86d"/></g>
-          <g id="tulip"><path d="M0 0C-27 -20 -24 -49 -11 -58C-7 -38 0 -39 2 -63C19 -47 27 -22 0 0Z" fill="url(#rose)" stroke="#d36d95" stroke-width="2"/><path d="M0 0Q-3 32 0 76" fill="none" stroke="#628e70" stroke-width="6"/></g>
-        </defs>
-        <rect width="760" height="820" fill="url(#bgGlow)"/>
-        <g opacity=".4" fill="#fff"><circle cx="95" cy="95" r="4"/><circle cx="652" cy="130" r="5"/><circle cx="110" cy="470" r="3"/><circle cx="660" cy="480" r="4"/><circle cx="380" cy="80" r="3"/></g>
-        <g fill="none" stroke="#e9a9c1" stroke-width="2" opacity=".45"><path d="M35 180Q90 115 145 180T255 180"/><path d="M505 120Q570 55 635 120T735 120"/></g>
-        <ellipse cx="380" cy="700" rx="235" ry="35" fill="#c77b9b" opacity=".15" filter="url(#softShadow)"/>
-        <!-- stems and greenery -->
-        <g fill="none" stroke="#638b70" stroke-width="7" stroke-linecap="round"><path d="M380 600Q350 410 190 205"/><path d="M380 600Q430 380 580 200"/><path d="M380 610Q300 400 310 160"/><path d="M390 600Q500 390 465 145"/><path d="M380 610Q410 420 385 185"/><path d="M370 610Q250 430 115 330"/><path d="M390 610Q520 430 650 320"/></g>
-        <g><use href="#leafPair" transform="translate(240 390) rotate(18) scale(.9)"/><use href="#leafPair" transform="translate(500 390) rotate(-25) scale(.95)"/><use href="#leafPair" transform="translate(320 300) rotate(45) scale(.72)"/><use href="#leafPair" transform="translate(440 285) rotate(-38) scale(.78)"/><use href="#leafPair" transform="translate(175 470) rotate(15) scale(.8)"/><use href="#leafPair" transform="translate(575 475) rotate(-18) scale(.8)"/><use href="#leafPair" transform="translate(365 460) rotate(4) scale(.8)"/></g>
-        <!-- tall tulips -->
-        <use href="#tulip" transform="translate(190 225) rotate(-18) scale(1.12)"/><use href="#tulip" transform="translate(570 220) rotate(17) scale(1.15)"/><use href="#tulip" transform="translate(310 165) rotate(-5) scale(.92)"/><use href="#tulip" transform="translate(465 160) rotate(8) scale(.95)"/>
-        <!-- blossoms behind the roses -->
-        <g><use href="#peonyFlower" transform="translate(260 330) scale(1.18)"/><use href="#peonyFlower" transform="translate(500 340) scale(1.12)"/><use href="#peonyFlower" transform="translate(380 250) scale(1.02)"/><use href="#daisy" transform="translate(160 405) scale(1.1)"/><use href="#daisy" transform="translate(605 410) scale(1.12)"/><use href="#daisy" transform="translate(330 415) scale(.85)"/><use href="#daisy" transform="translate(445 430) scale(.9)"/></g>
-        <g fill="url(#lilac)" stroke="#b77ab5" stroke-width="1"><circle cx="115" cy="360" r="12"/><circle cx="135" cy="345" r="10"/><circle cx="105" cy="333" r="9"/><circle cx="635" cy="350" r="12"/><circle cx="655" cy="333" r="10"/><circle cx="625" cy="323" r="9"/><circle cx="300" cy="205" r="9"/><circle cx="320" cy="190" r="8"/><circle cx="485" cy="220" r="9"/><circle cx="505" cy="205" r="8"/></g>
-        <!-- roses in the foreground -->
-        <use href="#roseFlower" transform="translate(245 435) scale(1.38)"/><use href="#roseFlower" transform="translate(515 445) scale(1.35)"/><use href="#roseFlower" transform="translate(380 365) scale(1.42)"/><use href="#peonyFlower" transform="translate(355 505) scale(1.12)"/><use href="#peonyFlower" transform="translate(450 520) scale(.95)"/>
-        <!-- little filler flowers -->
-        <g fill="#fff9fc" stroke="#e9b5ca" stroke-width="1"><circle cx="190" cy="315" r="6"/><circle cx="205" cy="300" r="5"/><circle cx="220" cy="320" r="5"/><circle cx="555" cy="300" r="6"/><circle cx="570" cy="285" r="5"/><circle cx="585" cy="310" r="5"/><circle cx="290" cy="470" r="5"/><circle cx="470" cy="390" r="5"/><circle cx="410" cy="300" r="5"/></g>
-        <!-- bouquet wrapping -->
-        <path d="M145 475Q380 585 615 475L535 740Q380 800 225 740Z" fill="url(#paper)" stroke="#e4a3bc" stroke-width="3"/>
-        <path d="M145 475Q245 570 380 585Q515 570 615 475" fill="none" stroke="#fff8fb" stroke-width="9" opacity=".9"/>
-        <path d="M210 560Q300 650 280 765M550 560Q460 650 480 765" fill="none" stroke="#fff6fa" stroke-width="5" opacity=".55"/>
-        <path d="M380 590L380 780" stroke="#d982a5" stroke-width="3" opacity=".3"/>
-        <!-- satin bow -->
-        <path d="M370 655C300 580 215 620 265 690C300 740 355 695 380 670C405 695 460 740 495 690C545 620 460 580 390 655Z" fill="url(#ribbon)" stroke="#d77b9e" stroke-width="3"/>
-        <path d="M370 665Q310 630 280 655M390 665Q450 630 480 655" fill="none" stroke="#fff1f6" stroke-width="7" opacity=".65"/>
-        <path d="M365 675L330 790L390 710L430 790L395 675Z" fill="url(#ribbon)" stroke="#d77b9e" stroke-width="2"/>
-        <ellipse cx="380" cy="666" rx="25" ry="22" fill="#d66f98" stroke="#ffe7ef" stroke-width="5"/><path d="M367 663Q380 647 393 663Q380 681 367 663Z" fill="#ffe5ed"/>
-        <g fill="#fff" opacity=".9"><path d="M150 250l5 13 13 5-13 5-5 13-5-13-13-5 13-5Z"/><path d="M625 250l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/><path d="M90 560l4 9 9 4-9 4-4 9-4-9-9-4 9-4Z"/><path d="M670 570l4 9 9 4-9 4-4 9-4-9-9-4 9-4Z"/></g>
-        <g fill="#d9789e" opacity=".85"><circle cx="130" cy="610" r="5"/><circle cx="640" cy="610" r="5"/><circle cx="175" cy="700" r="4"/><circle cx="590" cy="700" r="4"/></g>
-      </svg>
-      <button class="bouquet-note-hit" type="button" aria-label="Tap the glowing music note to open your song" title="Tap the music note" onclick="goTo('song')">♫</button>
-    </figure>
-    <p class="flower-hint">TAP THE GLOWING MUSIC NOTE TO CONTINUE ♡</p>
-    <p class="flower-dedication">Every flower here is a little wish for your happiness, your smile, and all the beautiful things waiting for you. 💗</p>
-</section>
-
-<section class="screen" id="song">
-    <div class="eyebrow">A little melody for you</div>
-    <div class="script" style="font-size:clamp(48px,9vw,76px);margin-top:12px">A Little Song For You</div>
-    <p class="subtitle">Every special day deserves a special song. Here's one I wanted to share with you.</p>
     <div class="music-card">
         <div class="music-note">🎧 💗 🎶</div>
-        <h2>A Song Just For You</h2>
-        <p>A little melody, just for you, Dana. 🌷</p>
+        <h2>A Little Song For You</h2>
+        <p>
+            Every special day deserves a special song.
+            Here's one I wanted to share with you.
+        </p>
         <div class="qr-frame">
             <img
                 src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1W19bowAmX4WJusclbWIbM%3Fsi%3D1b85126cf939418f"
@@ -362,7 +278,7 @@ h1{font-family:'Playfair Display',serif;font-size:clamp(42px,9vw,76px);line-heig
             >
         </div>
         <p class="scan-text">SCAN ME ♡</p>
-        <p>Let this song be a little part of your 18th. 🌷</p>
+        <p>A little melody, just for you, Dana. 🌷</p>
         <a
             class="spotify-link"
             href="https://open.spotify.com/track/1W19bowAmX4WJusclbWIbM?si=1b85126cf939418f"
@@ -370,6 +286,7 @@ h1{font-family:'Playfair Display',serif;font-size:clamp(42px,9vw,76px);line-heig
             rel="noopener noreferrer"
         >LISTEN ON SPOTIFY ♫</a>
     </div>
+
     <div class="script" style="font-size:50px">Happy Birthday!</div>
     <p class="subtitle">Never stop being you, Dana. ♡</p>
     <button class="btn btn-outline" onclick="goTo('birthday')">START AGAIN 🎂</button>
