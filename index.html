@@ -98,15 +98,20 @@ h1{font-family:'Playfair Display',serif;font-size:clamp(42px,9vw,76px);line-heig
 @media(max-width:600px){body::after{inset:7px;border-radius:20px}.container{padding:34px 16px}.letter-card{padding:27px 21px}.letter-body{font-size:13px;line-height:2}.envelope-wrapper{transform:scale(.92)}.qr-frame img{width:180px;height:180px}.cake-area{transform:scale(.94);transform-origin:center top;margin-bottom:-13px}.birthday-intro{font-size:13px}.eyebrow{letter-spacing:2.8px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
-/* FLOWER MEADOW PAGE */
-.flower-screen{max-width:920px!important}
-.flower-intro{max-width:610px;margin:0 auto 22px;color:#98788a;font-size:14px;line-height:1.9}
-.meadow-frame{position:relative;width:100%;max-width:850px;margin:22px auto 26px;overflow:hidden;border:1px solid rgba(255,255,255,.9);border-radius:30px;background:#e8f3e7;box-shadow:0 22px 60px rgba(94,119,91,.18)}
-.meadow-art{display:block;width:100%;height:auto}
-.meadow-caption{max-width:590px;margin:0 auto 24px;padding:24px 28px;border:1px solid rgba(239,190,209,.72);border-radius:24px;background:rgba(255,255,255,.76);box-shadow:var(--shadow);color:#916f82;font-family:'Playfair Display',serif;font-size:clamp(17px,2.5vw,21px);line-height:1.9}
-.meadow-caption span{display:block;margin-top:10px;color:#d16f96;font-family:'Great Vibes',cursive;font-size:35px;line-height:1.3}
+/* POLISHED FLOWER MEADOW PAGE */
+.flower-screen{max-width:1040px!important;padding:8px 0 24px}
+.flower-screen .eyebrow{background:rgba(255,255,255,.72);box-shadow:0 8px 25px rgba(153,105,124,.08)}
+.flower-title{font-size:clamp(48px,8vw,82px);margin:15px 0 5px;line-height:1.08;letter-spacing:-1.8px}
+.flower-intro{max-width:620px;margin:0 auto 25px;color:#98788a;font-size:14px;line-height:1.9}
+.meadow-frame{position:relative;width:100%;max-width:940px;margin:24px auto 27px;overflow:hidden;border:8px solid rgba(255,255,255,.86);border-radius:34px;background:#e8f3e7;box-shadow:0 28px 80px rgba(95,91,83,.2),0 4px 18px rgba(180,125,150,.12)}
+.meadow-art{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center 48%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.meadow-frame:hover .meadow-art{transform:scale(1.025)}
+.meadow-frame::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(180deg,transparent,rgba(50,52,43,.18));pointer-events:none}
+.meadow-caption{position:relative;max-width:700px;margin:0 auto 25px;padding:26px 34px;border:1px solid rgba(239,190,209,.65);border-radius:25px;background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,248,251,.83));box-shadow:0 18px 55px rgba(157,89,120,.1);color:#866779;font-family:'Playfair Display',serif;font-size:clamp(17px,2.5vw,21px);line-height:1.85}
+.meadow-caption::before{content:"✿";display:block;color:#d991ad;font-family:serif;font-size:22px;margin-bottom:8px}
+.meadow-caption span{display:block;margin-top:13px;color:#d16f96;font-family:'Great Vibes',cursive;font-size:39px;line-height:1.3}
 .flower-next{margin-bottom:12px}
-@media(max-width:600px){.meadow-frame{border-radius:19px;margin:17px auto 20px}.meadow-caption{padding:19px 17px;font-size:16px}.flower-intro{font-size:13px}}
+@media(max-width:600px){.flower-screen{padding:0}.flower-title{font-size:clamp(43px,12vw,62px);margin-top:12px}.flower-intro{font-size:13px;margin-bottom:17px}.meadow-frame{border-width:5px;border-radius:22px;margin:17px auto 21px}.meadow-art{aspect-ratio:4/5;object-position:49% center}.meadow-caption{padding:22px 19px;font-size:16px;line-height:1.8}.meadow-caption span{font-size:35px}}
 
 </style>
 </head>
@@ -279,85 +284,17 @@ h1{font-family:'Playfair Display',serif;font-size:clamp(42px,9vw,76px);line-heig
 
 <section class="screen flower-screen" id="flowers">
     <div class="eyebrow">A little garden, just for you</div>
-    <div class="script" style="font-size:clamp(48px,9vw,76px);margin-top:12px">A field of flowers</div>
-    <p class="flower-intro">I wish I could give you a whole field of flowers, so I made you a little one. 💗</p>
+    <h1 class="flower-title">A field of flowers</h1>
+    <p class="flower-intro">If I could give you a place to pause and feel surrounded by beauty, it would look a little something like this. ♡</p>
 
-    <div class="meadow-frame">
-      <svg class="meadow-art" viewBox="0 0 1000 650" role="img" aria-label="A girl with long dark hair sitting in a flower-filled meadow, holding a bouquet">
-        <defs>
-          <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d8eaf0"/><stop offset=".58" stop-color="#f7e9df"/><stop offset="1" stop-color="#e8efcf"/></linearGradient>
-          <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#9dbb83"/><stop offset="1" stop-color="#5f8b65"/></linearGradient>
-          <linearGradient id="dress" x2=".8" y2="1"><stop stop-color="#f9dce8"/><stop offset=".55" stop-color="#e9b5cb"/><stop offset="1" stop-color="#c982a4"/></linearGradient>
-          <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#49333a"/><stop offset=".48" stop-color="#211d27"/><stop offset="1" stop-color="#65404a"/></linearGradient>
-          <linearGradient id="skin" x2=".8" y2="1"><stop stop-color="#f8d8c8"/><stop offset="1" stop-color="#d99f91"/></linearGradient>
-          <filter id="softShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="9"/></filter>
-          <g id="flowerPink"><path d="M0 0 Q-7 -35 -22 -24 Q-31 -10 -5 3 Q-34 -4 -31 15 Q-25 31 -2 8 Q-13 34 5 36 Q22 30 7 7 Q33 20 37 3 Q37 -15 8 -4 Q26 -28 8 -34 Q-8 -35 0 0Z" fill="#f5a9c4"/><circle r="7" fill="#f7d77d"/><circle r="2.5" fill="#fff3c8"/></g>
-          <g id="flowerWhite"><path d="M0 0 Q-8 -28 -20 -17 Q-25 -5 -4 3 Q-28 -2 -27 12 Q-22 27 -2 8 Q-10 30 5 30 Q20 24 7 6 Q28 16 31 1 Q29 -13 7 -4 Q22 -25 7 -29 Q-7 -29 0 0Z" fill="#fff8ee"/><circle r="6" fill="#edc56c"/></g>
-          <g id="flowerPurple"><path d="M0 0 Q-5 -27 -18 -20 Q-27 -7 -4 3 Q-27 1 -26 15 Q-18 28 -2 8 Q-10 30 6 30 Q20 22 7 6 Q29 15 30 0 Q27 -15 7 -4 Q22 -25 6 -29 Q-8 -27 0 0Z" fill="#b8a3d8"/><circle r="6" fill="#f5d58a"/></g>
-        </defs>
-        <rect width="1000" height="650" fill="url(#sky)"/>
-        <circle cx="805" cy="112" r="56" fill="#fff3d5" opacity=".8"/>
-        <circle cx="805" cy="112" r="78" fill="#fff3d5" opacity=".18"/>
-        <g fill="#fff" opacity=".48"><ellipse cx="175" cy="115" rx="75" ry="19"/><ellipse cx="215" cy="106" rx="47" ry="23"/><ellipse cx="650" cy="170" rx="63" ry="16"/><ellipse cx="680" cy="162" rx="40" ry="22"/></g>
-        <path d="M0 350 Q150 270 315 344 T650 320 T1000 330 V650 H0Z" fill="#b9c99b"/>
-        <path d="M0 405 Q180 320 365 390 T720 370 T1000 390 V650 H0Z" fill="url(#hill)"/>
-        <path d="M0 485 Q220 405 430 465 T800 440 T1000 455 V650 H0Z" fill="#72976b"/>
-        <ellipse cx="500" cy="575" rx="235" ry="30" fill="#304f3e" opacity=".22" filter="url(#softShadow)"/>
-        <!-- distant meadow flowers -->
-        <g opacity=".95">
-          <use href="#flowerWhite" transform="translate(80 390) scale(.7)"/><use href="#flowerPink" transform="translate(170 350) scale(.55)"/><use href="#flowerPurple" transform="translate(275 400) scale(.6)"/><use href="#flowerWhite" transform="translate(735 370) scale(.65)"/><use href="#flowerPink" transform="translate(850 390) scale(.7)"/><use href="#flowerPurple" transform="translate(930 340) scale(.55)"/>
-          <use href="#flowerPink" transform="translate(115 470) scale(.8)"/><use href="#flowerWhite" transform="translate(245 455) scale(.65)"/><use href="#flowerPurple" transform="translate(785 460) scale(.7)"/><use href="#flowerWhite" transform="translate(900 485) scale(.75)"/>
-        </g>
-        <!-- seated girl: hair behind shoulders -->
-        <path d="M398 280 Q352 205 390 150 Q425 91 505 100 Q593 103 618 181 Q635 245 588 324 L573 410 L421 407Z" fill="url(#hair)"/>
-        <path d="M414 204 Q370 270 388 365 Q400 423 450 421 L458 314Z" fill="#30232c"/>
-        <path d="M575 200 Q626 263 603 361 Q589 415 548 420 L541 310Z" fill="#35232e"/>
-        <!-- legs folded to the side -->
-        <path d="M470 432 Q405 467 358 518 Q330 551 370 570 Q419 587 478 541 L558 492Z" fill="url(#skin)"/>
-        <path d="M526 438 Q584 461 625 510 Q649 540 617 560 Q580 575 539 535 L467 494Z" fill="url(#skin)"/>
-        <path d="M360 550 Q329 558 326 580 Q345 600 398 582 L425 562Z" fill="#e9b8ac"/>
-        <path d="M603 541 Q640 546 650 571 Q634 591 584 572 L560 552Z" fill="#e9b8ac"/>
-        <!-- dress and seated torso -->
-        <path d="M437 258 Q470 232 525 246 Q572 257 584 330 L614 466 Q560 510 449 488 Q397 475 389 442 L417 319Z" fill="url(#dress)"/>
-        <path d="M435 270 Q463 292 489 293 Q531 294 558 268 L578 337 Q526 373 427 347Z" fill="#f8e5ec" opacity=".55"/>
-        <path d="M408 425 Q497 450 599 424 L615 465 Q555 511 449 488 Q400 476 389 442Z" fill="#d993b0" opacity=".7"/>
-        <!-- neck and face -->
-        <path d="M469 225 L469 265 Q493 287 520 264 L517 220Z" fill="url(#skin)"/>
-        <ellipse cx="493" cy="190" rx="75" ry="91" fill="url(#skin)"/>
-        <!-- hair framing face -->
-        <path d="M418 201 Q398 124 458 104 Q529 78 575 137 Q596 170 567 220 Q558 167 535 151 Q490 178 435 161 Q437 187 418 201Z" fill="url(#hair)"/>
-        <path d="M426 155 Q410 204 432 251 Q444 272 455 275 Q440 223 451 175Z" fill="#392630"/>
-        <path d="M554 146 Q583 196 555 260 Q546 273 535 276 Q554 222 535 169Z" fill="#392630"/>
-        <!-- facial features -->
-        <path d="M458 193 Q470 184 482 193" fill="none" stroke="#68454a" stroke-width="3" stroke-linecap="round"/>
-        <path d="M506 193 Q519 184 531 193" fill="none" stroke="#68454a" stroke-width="3" stroke-linecap="round"/>
-        <ellipse cx="471" cy="201" rx="4" ry="5" fill="#49353a"/><ellipse cx="519" cy="201" rx="4" ry="5" fill="#49353a"/>
-        <path d="M493 205 Q488 218 495 220" fill="none" stroke="#c78e83" stroke-width="2" stroke-linecap="round"/>
-        <path d="M480 235 Q494 245 508 234" fill="none" stroke="#b86d78" stroke-width="2.8" stroke-linecap="round"/>
-        <ellipse cx="451" cy="218" rx="13" ry="7" fill="#e9949e" opacity=".28"/><ellipse cx="536" cy="218" rx="13" ry="7" fill="#e9949e" opacity=".28"/>
-        <!-- arms holding bouquet -->
-        <path d="M425 294 Q392 326 423 365 L470 398 Q487 405 496 389 Q501 376 482 365 L453 337 Q470 314 457 294Z" fill="url(#skin)"/>
-        <path d="M559 293 Q596 315 580 356 L541 390 Q523 402 510 387 Q502 374 521 361 L548 335 Q534 312 543 292Z" fill="url(#skin)"/>
-        <!-- bouquet stems -->
-        <g stroke="#527c53" stroke-width="5" stroke-linecap="round" fill="none"><path d="M474 387 L435 300 M486 390 L477 291 M498 390 L520 294 M510 389 L552 312 M488 390 L455 326"/></g>
-        <g fill="#6f9a69"><path d="M451 345 Q420 330 426 309 Q451 313 451 345Z"/><path d="M503 343 Q532 319 546 330 Q535 353 503 343Z"/><path d="M473 330 Q448 304 459 289 Q481 301 473 330Z"/><path d="M518 361 Q546 347 555 360 Q540 379 518 361Z"/></g>
-        <use href="#flowerPink" transform="translate(434 297) scale(.72)"/><use href="#flowerWhite" transform="translate(476 286) scale(.7)"/><use href="#flowerPurple" transform="translate(520 290) scale(.73)"/><use href="#flowerPink" transform="translate(552 308) scale(.62)"/><use href="#flowerWhite" transform="translate(455 323) scale(.57)"/>
-        <!-- foreground grass and abundant flowers -->
-        <g stroke="#4e7955" stroke-width="3" stroke-linecap="round" fill="none" opacity=".9"><path d="M25 650 Q30 560 8 530 M48 650 Q72 575 91 554 M130 650 Q112 578 123 548 M210 650 Q222 572 245 542 M300 650 Q286 570 275 550 M700 650 Q720 574 743 545 M820 650 Q806 566 790 535 M930 650 Q940 568 970 540"/></g>
-        <g>
-          <use href="#flowerPink" transform="translate(45 560) scale(1.05)"/><use href="#flowerWhite" transform="translate(115 600) scale(.9)"/><use href="#flowerPurple" transform="translate(190 555) scale(1.1)"/><use href="#flowerWhite" transform="translate(275 600) scale(.95)"/><use href="#flowerPink" transform="translate(340 570) scale(.72)"/><use href="#flowerPurple" transform="translate(665 590) scale(.95)"/><use href="#flowerWhite" transform="translate(740 555) scale(1.05)"/><use href="#flowerPink" transform="translate(830 600) scale(.95)"/><use href="#flowerPurple" transform="translate(915 555) scale(1.05)"/><use href="#flowerWhite" transform="translate(975 610) scale(.8)"/>
-          <use href="#flowerWhite" transform="translate(80 640) scale(.72)"/><use href="#flowerPink" transform="translate(230 635) scale(.75)"/><use href="#flowerPurple" transform="translate(365 635) scale(.7)"/><use href="#flowerPink" transform="translate(625 645) scale(.72)"/><use href="#flowerWhite" transform="translate(790 640) scale(.75)"/><use href="#flowerPink" transform="translate(890 640) scale(.7)"/>
-        </g>
-        <!-- butterflies -->
-        <g fill="#fff7fb" stroke="#dca5bb" stroke-width="2"><path d="M265 195 Q225 151 228 194 Q230 219 265 205 Q299 219 302 193 Q302 153 265 195Z"/><path d="M715 245 Q680 206 678 241 Q680 265 715 252 Q750 266 753 240 Q753 204 715 245Z"/></g>
-        <g fill="#dca5bb"><circle cx="265" cy="202" r="3"/><circle cx="715" cy="249" r="3"/></g>
-        <g fill="#fff" opacity=".7"><circle cx="340" cy="155" r="3"/><circle cx="650" cy="110" r="4"/><circle cx="760" cy="315" r="3"/><circle cx="190" cy="285" r="3"/><circle cx="850" cy="205" r="3"/></g>
-      </svg>
-    </div>
+    <figure class="meadow-frame">
+      <img class="meadow-art" src="Dana_Meadow_Illustration.png" alt="A young woman in a flowing pink dress sitting in a flower-filled meadow, holding a bouquet at sunset, with butterflies around her">
+    </figure>
 
     <div class="meadow-caption">
-        If I could, I'd let you sit here as long as you wanted,
-        surrounded by every flower in the world — because you deserve a world that feels this gentle and beautiful.
+        I wish you could sit here for as long as you wanted,
+        with the warm sunlight, the soft breeze, and a thousand flowers all around you.
+        You deserve days that feel this peaceful and beautiful.
         <span>Keep blooming, Dana. ♡</span>
     </div>
     <button class="btn flower-next" onclick="goTo('song')">AND NOW, ONE LAST LITTLE SURPRISE ♫</button>
